@@ -92,17 +92,17 @@ flowchart LR
 
 ## 1. Thông tin người nộp
 
-- Họ và tên: <!-- Điền -->
-- Mã học viên: <!-- Điền -->
-- Lớp: <!-- Điền -->
-- Bài đã chọn: <!-- Điền: "A · Trợ lý tư vấn buổi tối", "B · Harbor Docs" hoặc "C · tên sản phẩm của bạn" -->
-- Link Google Sheet (quyền xem): <!-- Điền: link ở chế độ ai có link cũng xem được; làm bằng Excel thì ghi "Không dùng Google Sheets" -->
+- Họ và tên: Phạm Quang Trường
+- Mã học viên: 2A202603378
+- Lớp: K5 - Track 1
+- Bài đã chọn: B · Harbor Docs
+- Link Google Sheet (quyền xem): Không dùng Google Sheets
 
 **Ba dòng trả lời nhà đầu tư** (viết ở Trạm 6, mỗi dòng một câu, có số):
 
-- Dòng 1 · Ai trả tiền, trả theo cái gì: <!-- Điền -->
-- Dòng 2 · Mỗi đơn vị có lãi không: <!-- Điền: con số chứng minh -->
-- Dòng 3 · Gặp khách ở đâu, vì sao họ tin: <!-- Điền -->
+- Dòng 1 · Ai trả tiền, trả theo cái gì: COO hoặc Trưởng khối vận hành trả từ túi giờ công vận hành (so với 25,2 triệu/tháng tiền công ghi chép tay), theo mô hình Hybrid 180.000đ/ghế/tháng kèm hạn mức 15 cuộc họp/ghế (gộp quỹ 600 cuộc/40 ghế).
+- Dòng 2 · Mỗi đơn vị có lãi không: Có lãi rõ rệt — chi phí đủ 4 lớp là 6.356đ/biên bản hoàn thành (1.815.396đ/tháng), doanh thu 7.200.000đ/tháng cho biên lãi gộp 74,8% và chịu được tới 13,2 ghế dùng nặng/40 ghế (hiện mới 4 ghế) mới chạm ngưỡng 60%.
+- Dòng 3 · Gặp khách ở đâu, vì sao họ tin: Gặp PM lúc 16h30 ngay trên Google Calendar/Meet qua kênh PLG (Google Workspace Marketplace) để tránh vùng chết 276,9 USD/tháng, và thuyết phục phòng mua hàng bằng biên bản gắn timestamp gốc, cam kết không huấn luyện mô hình, nút xuất dữ liệu mở và bộ bằng chứng 6 tài sản.
 
 | Phần | Ở đâu |
 |---|---|
@@ -115,9 +115,10 @@ flowchart LR
 
 Đưa ONE-PAGER cho một bạn khác đọc 2 phút. Bạn ấy phải trả lời được, không hỏi lại quá 3 câu: bạn bán gì, cho ai, tính tiền theo đơn vị nào; mỗi đơn vị có lãi không, con số nào chứng minh; gặp khách ở đâu, vì sao kênh đó.
 
-- Người đọc: <!-- Điền: tên hoặc "bạn cùng lớp" -->
-- Trả lời được 3 câu mà không hỏi lại quá 3 câu: <!-- Điền: Có / Không -->
+- Người đọc: Bạn cùng lớp (Track 1)
+- Trả lời được 3 câu mà không hỏi lại quá 3 câu: Có
 
 | Câu bạn đọc hỏi lại | Bạn đã sửa gì trên ONE-PAGER |
 |---|---|
-| <!-- Điền --> | |
+| Ngân sách CAC 64,6 triệu gấp 1,4 lần chi phí sales 47 triệu, sao không bán Sales-led mà lại chọn PLG? | Bổ sung rõ ngay cạnh dòng CAC rằng doanh thu 276,9 USD/tháng nằm trong vùng chết và chu kỳ sales 14 tuần không kịp runway 9 tháng. |
+| "Ngưỡng sống còn 13,2 ghế dùng nặng" nghĩa là cao hơn hay thấp hơn 4 ghế hiện tại thì an toàn? | Ghi rõ "13,2 ghế dùng nặng/40 ghế (để biên ≥ 60%)" đối chiếu trực tiếp với "Eval hiện tại: 4,0 ghế dùng nặng" để thấy ngay còn dư biên độ an toàn. |
